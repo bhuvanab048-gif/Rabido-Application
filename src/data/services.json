@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Rapido Bike",
+    "description": "Beat the traffic, reach on time",
+    "basePrice": 20,
+    "pricePerKm": 5,
+    "image": "https://cdn-icons-png.flaticon.com/512/3082/3082383.png"
+  },
+  {
+    "id": 2,
+    "name": "Rapido Auto",
+    "description": "Safe data everyday rides",
+    "basePrice": 30,
+    "pricePerKm": 10,
+    "image": "https://cdn-icons-png.flaticon.com/512/2555/2555023.png"
+  },
+  {
+    "id": 3,
+    "name": "Cab",
+    "description": "Comfortable car rides",
+    "basePrice": 50,
+    "pricePerKm": 15,
+    "image": "https://cdn-icons-png.flaticon.com/512/3089/3089803.png"
+  }
+]
